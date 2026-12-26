@@ -1,0 +1,24 @@
+{
+    "$schema":  "https://mintlify.com/docs.json",
+    "theme":  "mint",
+    "name":  "Doostihaa Archive",
+    "colors":  {
+                   "primary":  "#16A34A",
+                   "light":  "#07C983",
+                   "dark":  "#15803D"
+               },
+    "seo":  {
+                "indexing":  "all"
+            },
+    "navigation":  {
+                       "groups":  [
+                                      {
+                                          "group":  "Archive",
+                                          "pages":  [
+                                                        "index",
+                                                        "posts/post-100384"
+                                                    ]
+                                      }
+                                  ]
+                   }
+}
